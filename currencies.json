@@ -1,23 +1,23 @@
 {
-  "updated": "2026-11-28 09:05",
+  "updated": "2026-11-30 09:19",
   "currencies": [
     {
       "code": "USD",
       "name": "JAV doleris",
-      "buy": "1.121",
-      "sell": "1.067"
+      "buy": "1.119",
+      "sell": "1.066"
     },
     {
       "code": "GBP",
       "name": "D. Britanijos svaras",
-      "buy": "0.860",
-      "sell": "0.825"
+      "buy": "0.859",
+      "sell": "0.824"
     },
     {
       "code": "CHF",
       "name": "Šveicarijos frankas",
-      "buy": "0.939",
-      "sell": "0.898"
+      "buy": "0.941",
+      "sell": "0.899"
     },
     {
       "code": "PLN",
@@ -35,7 +35,7 @@
       "code": "SEK",
       "name": "Švedijos krona",
       "buy": "12,00",
-      "sell": "11,45"
+      "sell": "11,50"
     },
     {
       "code": "DKK",
@@ -52,7 +52,7 @@
     {
       "code": "HUF",
       "name": "Vengrijos forintas",
-      "buy": "385.0",
+      "buy": "384.0",
       "sell": "353.0"
     },
     {
@@ -70,8 +70,8 @@
     {
       "code": "CAD",
       "name": "Kanados doleris",
-      "buy": "1.608",
-      "sell": "1.528"
+      "buy": "1.606",
+      "sell": "1.527"
     },
     {
       "code": "AUD",
@@ -82,7 +82,7 @@
     {
       "code": "TRY",
       "name": "Turkijos lira",
-      "buy": "55,80",
+      "buy": "55,70",
       "sell": "50,50"
     },
     {
@@ -106,8 +106,8 @@
     {
       "code": "ILS",
       "name": "Izraelio naujasis šekelis",
-      "buy": "4,29",
-      "sell": "3,66"
+      "buy": "4,25",
+      "sell": "3,62"
     },
     {
       "code": "CNY",
@@ -118,14 +118,14 @@
     {
       "code": "THB",
       "name": "Tailando batas",
-      "buy": "40,90",
-      "sell": "33,80"
+      "buy": "40,60",
+      "sell": "33,60"
     },
     {
       "code": "AED",
       "name": "JAE Dirhamas",
-      "buy": "4,30",
-      "sell": "3,90"
+      "buy": "4,29",
+      "sell": "3,89"
     },
     {
       "code": "BYN",
@@ -143,7 +143,7 @@
       "code": "RUB",
       "name": "Rusijos rublis",
       "buy": "94,00",
-      "sell": "90,00"
+      "sell": "89,00"
     }
   ]
 }
