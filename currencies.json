@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-01 08:54",
+  "updated": "2026-12-02 08:55",
   "currencies": [
     {
       "code": "USD",
       "name": "JAV doleris",
-      "buy": "1.116",
-      "sell": "1.063"
+      "buy": "1.113",
+      "sell": "1.060"
     },
     {
       "code": "GBP",
@@ -16,14 +16,14 @@
     {
       "code": "CHF",
       "name": "Šveicarijos frankas",
-      "buy": "0.941",
-      "sell": "0.899"
+      "buy": "0.945",
+      "sell": "0,903"
     },
     {
       "code": "PLN",
       "name": "Lenkijos zlotas",
-      "buy": "4.52",
-      "sell": "4.41"
+      "buy": "4.49",
+      "sell": "4.38"
     },
     {
       "code": "NOK",
@@ -46,20 +46,20 @@
     {
       "code": "CZK",
       "name": "Čekijos krona",
-      "buy": "25,10",
-      "sell": "23.60"
+      "buy": "25,00",
+      "sell": "23.50"
     },
     {
       "code": "HUF",
       "name": "Vengrijos forintas",
       "buy": "384.0",
-      "sell": "353.0"
+      "sell": "352.0"
     },
     {
       "code": "RON",
       "name": "Rumunijos lėja",
-      "buy": "5.61",
-      "sell": "5,02"
+      "buy": "5.60",
+      "sell": "5,01"
     },
     {
       "code": "JPY",
@@ -70,20 +70,20 @@
     {
       "code": "CAD",
       "name": "Kanados doleris",
-      "buy": "1.603",
-      "sell": "1.524"
+      "buy": "1.598",
+      "sell": "1.519"
     },
     {
       "code": "AUD",
       "name": "Australijos doleris",
-      "buy": "1.707",
-      "sell": "1,610"
+      "buy": "1.703",
+      "sell": "1,607"
     },
     {
       "code": "TRY",
       "name": "Turkijos lira",
-      "buy": "55,70",
-      "sell": "50,40"
+      "buy": "55,50",
+      "sell": "50,30"
     },
     {
       "code": "UAH",
@@ -94,7 +94,7 @@
     {
       "code": "GEL",
       "name": "Gruzijos laris",
-      "buy": "2,84",
+      "buy": "2,83",
       "sell": "2.62"
     },
     {
@@ -106,8 +106,8 @@
     {
       "code": "ILS",
       "name": "Izraelio naujasis šekelis",
-      "buy": "4,21",
-      "sell": "3,59"
+      "buy": "4,17",
+      "sell": "3,55"
     },
     {
       "code": "CNY",
@@ -124,8 +124,8 @@
     {
       "code": "AED",
       "name": "JAE Dirhamas",
-      "buy": "4,28",
-      "sell": "3,88"
+      "buy": "4,27",
+      "sell": "3,87"
     },
     {
       "code": "BYN",
@@ -143,7 +143,7 @@
       "code": "RUB",
       "name": "Rusijos rublis",
       "buy": "94,00",
-      "sell": "89,00"
+      "sell": "90,00"
     }
   ]
 }
