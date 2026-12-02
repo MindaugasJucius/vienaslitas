@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 08:55",
+  "updated": "2026-12-02 12:04",
   "currencies": [
     {
       "code": "USD",
@@ -16,8 +16,8 @@
     {
       "code": "CHF",
       "name": "Šveicarijos frankas",
-      "buy": "0.945",
-      "sell": "0,903"
+      "buy": "0.947",
+      "sell": "0,905"
     },
     {
       "code": "PLN",
@@ -40,8 +40,8 @@
     {
       "code": "DKK",
       "name": "Danijos krona",
-      "buy": "8.200",
-      "sell": "7.900"
+      "buy": "8.400",
+      "sell": "8,00"
     },
     {
       "code": "CZK",
@@ -136,7 +136,7 @@
     {
       "code": "ISK",
       "name": "Islandijos krona",
-      "buy": "192",
+      "buy": "191",
       "sell": "137"
     },
     {
