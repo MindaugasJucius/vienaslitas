@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-08 08:46",
+  "updated": "2026-12-09 09:35",
   "currencies": [
     {
       "code": "USD",
       "name": "JAV doleris",
       "buy": "1.113",
-      "sell": "1.061"
+      "sell": "1.060"
     },
     {
       "code": "GBP",
       "name": "D. Britanijos svaras",
-      "buy": "0.862",
-      "sell": "0.827"
+      "buy": "0.860",
+      "sell": "0.825"
     },
     {
       "code": "CHF",
       "name": "Šveicarijos frankas",
-      "buy": "0.953",
-      "sell": "0,911"
+      "buy": "0.955",
+      "sell": "0,912"
     },
     {
       "code": "PLN",
       "name": "Lenkijos zlotas",
-      "buy": "4.48",
-      "sell": "4.37"
+      "buy": "4.50",
+      "sell": "4.40"
     },
     {
       "code": "NOK",
@@ -46,7 +46,7 @@
     {
       "code": "CZK",
       "name": "Čekijos krona",
-      "buy": "25,00",
+      "buy": "25,10",
       "sell": "23.60"
     },
     {
@@ -64,25 +64,25 @@
     {
       "code": "JPY",
       "name": "Japonijos jena",
-      "buy": "178.0",
-      "sell": "163,0"
+      "buy": "179.0",
+      "sell": "164,0"
     },
     {
       "code": "CAD",
       "name": "Kanados doleris",
-      "buy": "1.599",
-      "sell": "1.520"
+      "buy": "1.597",
+      "sell": "1.518"
     },
     {
       "code": "AUD",
       "name": "Australijos doleris",
-      "buy": "1.719",
-      "sell": "1,622"
+      "buy": "1.715",
+      "sell": "1,618"
     },
     {
       "code": "TRY",
       "name": "Turkijos lira",
-      "buy": "55,70",
+      "buy": "55,80",
       "sell": "50,50"
     },
     {
@@ -100,20 +100,20 @@
     {
       "code": "SCP",
       "name": "Škotijos svaras sterlingų",
-      "buy": "0,891",
-      "sell": "0,860"
+      "buy": "0,890",
+      "sell": "0,850"
     },
     {
       "code": "ILS",
       "name": "Izraelio naujasis šekelis",
-      "buy": "4,24",
-      "sell": "3,61"
+      "buy": "4,18",
+      "sell": "3,59"
     },
     {
       "code": "CNY",
       "name": "Kinijos ženminbi juanis",
-      "buy": "7,59",
-      "sell": "6,77"
+      "buy": "7,62",
+      "sell": "6,80"
     },
     {
       "code": "THB",
