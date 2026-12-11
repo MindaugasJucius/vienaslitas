@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-11 08:37",
+  "updated": "2026-12-11 10:52",
   "currencies": [
     {
       "code": "USD",
       "name": "JAV doleris",
-      "buy": "1.104",
-      "sell": "1.052"
+      "buy": "1.110",
+      "sell": "1.057"
     },
     {
       "code": "GBP",
       "name": "D. Britanijos svaras",
-      "buy": "0.859",
-      "sell": "0.825"
+      "buy": "0.860",
+      "sell": "0.826"
     },
     {
       "code": "CHF",
       "name": "Šveicarijos frankas",
-      "buy": "0.958",
-      "sell": "0,915"
+      "buy": "0.955",
+      "sell": "0,912"
     },
     {
       "code": "PLN",
       "name": "Lenkijos zlotas",
-      "buy": "4.54",
-      "sell": "4.43"
+      "buy": "4.53",
+      "sell": "4.42"
     },
     {
       "code": "NOK",
@@ -52,8 +52,8 @@
     {
       "code": "HUF",
       "name": "Vengrijos forintas",
-      "buy": "384.0",
-      "sell": "353.0"
+      "buy": "383.0",
+      "sell": "352.0"
     },
     {
       "code": "RON",
@@ -64,14 +64,14 @@
     {
       "code": "JPY",
       "name": "Japonijos jena",
-      "buy": "179.0",
-      "sell": "164,0"
+      "buy": "178.0",
+      "sell": "163,0"
     },
     {
       "code": "CAD",
       "name": "Kanados doleris",
-      "buy": "1.606",
-      "sell": "1.523"
+      "buy": "1.605",
+      "sell": "1.525"
     },
     {
       "code": "AUD",
@@ -82,8 +82,8 @@
     {
       "code": "TRY",
       "name": "Turkijos lira",
-      "buy": "55,40",
-      "sell": "50,20"
+      "buy": "55,70",
+      "sell": "50,50"
     },
     {
       "code": "UAH",
@@ -95,7 +95,7 @@
       "code": "GEL",
       "name": "Gruzijos laris",
       "buy": "2,82",
-      "sell": "2.60"
+      "sell": "2.61"
     },
     {
       "code": "SCP",
@@ -118,14 +118,14 @@
     {
       "code": "THB",
       "name": "Tailando batas",
-      "buy": "40,30",
+      "buy": "40,40",
       "sell": "33,40"
     },
     {
       "code": "AED",
       "name": "JAE Dirhamas",
-      "buy": "4,23",
-      "sell": "3,84"
+      "buy": "4,25",
+      "sell": "3,86"
     },
     {
       "code": "BYN",
