@@ -1,29 +1,29 @@
 {
-  "updated": "2026-12-17 09:09",
+  "updated": "2026-12-18 10:39",
   "currencies": [
     {
       "code": "USD",
       "name": "JAV doleris",
-      "buy": "1,095",
-      "sell": "1.042"
+      "buy": "1,098",
+      "sell": "1.046"
     },
     {
       "code": "GBP",
       "name": "D. Britanijos svaras",
-      "buy": "0.860",
-      "sell": "0.826"
+      "buy": "0.863",
+      "sell": "0.828"
     },
     {
       "code": "CHF",
       "name": "Šveicarijos frankas",
-      "buy": "0.958",
-      "sell": "0,915"
+      "buy": "0.953",
+      "sell": "0,912"
     },
     {
       "code": "PLN",
       "name": "Lenkijos zlotas",
-      "buy": "4.52",
-      "sell": "4.41"
+      "buy": "4.51",
+      "sell": "4.39"
     },
     {
       "code": "NOK",
@@ -35,7 +35,7 @@
       "code": "SEK",
       "name": "Švedijos krona",
       "buy": "12,20",
-      "sell": "11,65"
+      "sell": "11,70"
     },
     {
       "code": "DKK",
@@ -47,43 +47,43 @@
       "code": "CZK",
       "name": "Čekijos krona",
       "buy": "25,10",
-      "sell": "23.70"
+      "sell": "23.60"
     },
     {
       "code": "HUF",
       "name": "Vengrijos forintas",
-      "buy": "382.0",
+      "buy": "381.0",
       "sell": "350.0"
     },
     {
       "code": "RON",
       "name": "Rumunijos lėja",
-      "buy": "5.61",
-      "sell": "5,03"
+      "buy": "5.64",
+      "sell": "5,05"
     },
     {
       "code": "JPY",
       "name": "Japonijos jena",
-      "buy": "177.0",
-      "sell": "162,0"
+      "buy": "176.0",
+      "sell": "161,0"
     },
     {
       "code": "CAD",
       "name": "Kanados doleris",
-      "buy": "1.594",
-      "sell": "1.515"
+      "buy": "1.596",
+      "sell": "1.517"
     },
     {
       "code": "AUD",
       "name": "Australijos doleris",
-      "buy": "1.734",
-      "sell": "1,636"
+      "buy": "1.722",
+      "sell": "1,625"
     },
     {
       "code": "TRY",
       "name": "Turkijos lira",
-      "buy": "55,10",
-      "sell": "50,00"
+      "buy": "55,40",
+      "sell": "50,20"
     },
     {
       "code": "UAH",
@@ -100,14 +100,14 @@
     {
       "code": "SCP",
       "name": "Škotijos svaras sterlingų",
-      "buy": "0,891",
-      "sell": "0,835"
+      "buy": "0,893",
+      "sell": "0,83"
     },
     {
       "code": "ILS",
       "name": "Izraelio naujasis šekelis",
-      "buy": "4,25",
-      "sell": "3,63"
+      "buy": "4,20",
+      "sell": "3,58"
     },
     {
       "code": "CNY",
@@ -118,14 +118,14 @@
     {
       "code": "THB",
       "name": "Tailando batas",
-      "buy": "40,10",
-      "sell": "33,10"
+      "buy": "40,30",
+      "sell": "33,30"
     },
     {
       "code": "AED",
       "name": "JAE Dirhamas",
-      "buy": "4,20",
-      "sell": "3,80"
+      "buy": "4,22",
+      "sell": "3,83"
     },
     {
       "code": "BYN",
