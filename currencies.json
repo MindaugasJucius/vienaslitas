@@ -1,23 +1,23 @@
 {
-  "updated": "2026-12-19 09:27",
+  "updated": "2026-12-21 08:35",
   "currencies": [
     {
       "code": "USD",
       "name": "JAV doleris",
-      "buy": "1,093",
-      "sell": "1.041"
+      "buy": "1,095",
+      "sell": "1.043"
     },
     {
       "code": "GBP",
       "name": "D. Britanijos svaras",
       "buy": "0.860",
-      "sell": "0.825"
+      "sell": "0.826"
     },
     {
       "code": "CHF",
       "name": "Šveicarijos frankas",
       "buy": "0.952",
-      "sell": "0,911"
+      "sell": "0,910"
     },
     {
       "code": "PLN",
@@ -65,24 +65,24 @@
       "code": "JPY",
       "name": "Japonijos jena",
       "buy": "176.0",
-      "sell": "161,0"
+      "sell": "162,0"
     },
     {
       "code": "CAD",
       "name": "Kanados doleris",
-      "buy": "1.588",
-      "sell": "1.509"
+      "buy": "1.589",
+      "sell": "1.510"
     },
     {
       "code": "AUD",
       "name": "Australijos doleris",
       "buy": "1.717",
-      "sell": "1,620"
+      "sell": "1,619"
     },
     {
       "code": "TRY",
       "name": "Turkijos lira",
-      "buy": "55,10",
+      "buy": "55,20",
       "sell": "50,00"
     },
     {
@@ -95,36 +95,36 @@
       "code": "GEL",
       "name": "Gruzijos laris",
       "buy": "2,78",
-      "sell": "2.56"
+      "sell": "2.57"
     },
     {
       "code": "SCP",
       "name": "Škotijos svaras sterlingų",
-      "buy": "0,829",
-      "sell": "0,834"
+      "buy": "0,891",
+      "sell": "0,835"
     },
     {
       "code": "ILS",
       "name": "Izraelio naujasis šekelis",
       "buy": "4,18",
-      "sell": "3,56"
+      "sell": "3,57"
     },
     {
       "code": "CNY",
       "name": "Kinijos ženminbi juanis",
-      "buy": "7,70",
-      "sell": "6,82"
+      "buy": "7,66",
+      "sell": "6,74"
     },
     {
       "code": "THB",
       "name": "Tailando batas",
-      "buy": "40,20",
+      "buy": "40,10",
       "sell": "33,20"
     },
     {
       "code": "AED",
       "name": "JAE Dirhamas",
-      "buy": "4,19",
+      "buy": "4,20",
       "sell": "3,80"
     },
     {
