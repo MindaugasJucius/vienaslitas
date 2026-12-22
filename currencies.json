@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 08:35",
+  "updated": "2026-12-22 08:47",
   "currencies": [
     {
       "code": "USD",
@@ -10,20 +10,20 @@
     {
       "code": "GBP",
       "name": "D. Britanijos svaras",
-      "buy": "0.860",
-      "sell": "0.826"
+      "buy": "0.861",
+      "sell": "0.827"
     },
     {
       "code": "CHF",
       "name": "Šveicarijos frankas",
-      "buy": "0.952",
-      "sell": "0,910"
+      "buy": "0.950",
+      "sell": "0,909"
     },
     {
       "code": "PLN",
       "name": "Lenkijos zlotas",
-      "buy": "4.48",
-      "sell": "4.37"
+      "buy": "4.47",
+      "sell": "4.36"
     },
     {
       "code": "NOK",
@@ -58,32 +58,32 @@
     {
       "code": "RON",
       "name": "Rumunijos lėja",
-      "buy": "5.61",
-      "sell": "5,02"
+      "buy": "5.62",
+      "sell": "5,03"
     },
     {
       "code": "JPY",
       "name": "Japonijos jena",
       "buy": "176.0",
-      "sell": "162,0"
+      "sell": "161,0"
     },
     {
       "code": "CAD",
       "name": "Kanados doleris",
-      "buy": "1.589",
-      "sell": "1.510"
+      "buy": "1.584",
+      "sell": "1.506"
     },
     {
       "code": "AUD",
       "name": "Australijos doleris",
-      "buy": "1.717",
-      "sell": "1,619"
+      "buy": "1.714",
+      "sell": "1,617"
     },
     {
       "code": "TRY",
       "name": "Turkijos lira",
-      "buy": "55,20",
-      "sell": "50,00"
+      "buy": "55,30",
+      "sell": "50,10"
     },
     {
       "code": "UAH",
@@ -100,14 +100,14 @@
     {
       "code": "SCP",
       "name": "Škotijos svaras sterlingų",
-      "buy": "0,891",
-      "sell": "0,835"
+      "buy": "0,892",
+      "sell": "0,837"
     },
     {
       "code": "ILS",
       "name": "Izraelio naujasis šekelis",
-      "buy": "4,18",
-      "sell": "3,57"
+      "buy": "4,20",
+      "sell": "3,59"
     },
     {
       "code": "CNY",
@@ -125,7 +125,7 @@
       "code": "AED",
       "name": "JAE Dirhamas",
       "buy": "4,20",
-      "sell": "3,80"
+      "sell": "3,81"
     },
     {
       "code": "BYN",
@@ -136,14 +136,14 @@
     {
       "code": "ISK",
       "name": "Islandijos krona",
-      "buy": "191",
+      "buy": "190",
       "sell": "136"
     },
     {
       "code": "RUB",
       "name": "Rusijos rublis",
       "buy": "93,00",
-      "sell": "89,00"
+      "sell": "88,00"
     }
   ]
 }
