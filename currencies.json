@@ -1,11 +1,11 @@
 {
-  "updated": "2026-12-22 08:47",
+  "updated": "2026-12-23 08:54",
   "currencies": [
     {
       "code": "USD",
       "name": "JAV doleris",
       "buy": "1,095",
-      "sell": "1.043"
+      "sell": "1.042"
     },
     {
       "code": "GBP",
@@ -17,18 +17,18 @@
       "code": "CHF",
       "name": "Šveicarijos frankas",
       "buy": "0.950",
-      "sell": "0,909"
+      "sell": "0,908"
     },
     {
       "code": "PLN",
       "name": "Lenkijos zlotas",
-      "buy": "4.47",
-      "sell": "4.36"
+      "buy": "4.50",
+      "sell": "4.38"
     },
     {
       "code": "NOK",
       "name": "Norvegijos krona",
-      "buy": "12,80",
+      "buy": "12,85",
       "sell": "12,40"
     },
     {
@@ -52,8 +52,8 @@
     {
       "code": "HUF",
       "name": "Vengrijos forintas",
-      "buy": "380.0",
-      "sell": "349.0"
+      "buy": "382.0",
+      "sell": "351.0"
     },
     {
       "code": "RON",
@@ -70,14 +70,14 @@
     {
       "code": "CAD",
       "name": "Kanados doleris",
-      "buy": "1.584",
-      "sell": "1.506"
+      "buy": "1.583",
+      "sell": "1.505"
     },
     {
       "code": "AUD",
       "name": "Australijos doleris",
-      "buy": "1.714",
-      "sell": "1,617"
+      "buy": "1.711",
+      "sell": "1,615"
     },
     {
       "code": "TRY",
@@ -100,13 +100,13 @@
     {
       "code": "SCP",
       "name": "Škotijos svaras sterlingų",
-      "buy": "0,892",
-      "sell": "0,837"
+      "buy": "0,891",
+      "sell": "0,836"
     },
     {
       "code": "ILS",
       "name": "Izraelio naujasis šekelis",
-      "buy": "4,20",
+      "buy": "4,21",
       "sell": "3,59"
     },
     {
@@ -142,8 +142,8 @@
     {
       "code": "RUB",
       "name": "Rusijos rublis",
-      "buy": "93,00",
-      "sell": "88,00"
+      "buy": "92,00",
+      "sell": "87,00"
     }
   ]
 }
