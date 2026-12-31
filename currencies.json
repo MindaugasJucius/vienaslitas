@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-30 08:29",
+  "updated": "2026-12-31 08:35",
   "currencies": [
     {
       "code": "USD",
       "name": "JAV doleris",
-      "buy": "1,089",
-      "sell": "1.037"
+      "buy": "1,086",
+      "sell": "1.034"
     },
     {
       "code": "GBP",
       "name": "D. Britanijos svaras",
-      "buy": "0.859",
-      "sell": "0.825"
+      "buy": "0.858",
+      "sell": "0.824"
     },
     {
       "code": "CHF",
@@ -23,12 +23,12 @@
       "code": "PLN",
       "name": "Lenkijos zlotas",
       "buy": "4.49",
-      "sell": "4.37"
+      "sell": "4.39"
     },
     {
       "code": "NOK",
       "name": "Norvegijos krona",
-      "buy": "12,85",
+      "buy": "12,80",
       "sell": "12,40"
     },
     {
@@ -52,8 +52,8 @@
     {
       "code": "HUF",
       "name": "Vengrijos forintas",
-      "buy": "379.0",
-      "sell": "348.0"
+      "buy": "378.0",
+      "sell": "347.0"
     },
     {
       "code": "RON",
@@ -64,20 +64,20 @@
     {
       "code": "JPY",
       "name": "Japonijos jena",
-      "buy": "176.0",
+      "buy": "175.0",
       "sell": "161,0"
     },
     {
       "code": "CAD",
       "name": "Kanados doleris",
-      "buy": "1.581",
-      "sell": "1.503"
+      "buy": "1.576",
+      "sell": "1.498"
     },
     {
       "code": "AUD",
       "name": "Australijos doleris",
-      "buy": "1.702",
-      "sell": "1,605"
+      "buy": "1.696",
+      "sell": "1,600"
     },
     {
       "code": "TRY",
@@ -94,8 +94,8 @@
     {
       "code": "GEL",
       "name": "Gruzijos laris",
-      "buy": "2,77",
-      "sell": "2.56"
+      "buy": "2,76",
+      "sell": "2.55"
     },
     {
       "code": "SCP",
@@ -118,14 +118,14 @@
     {
       "code": "THB",
       "name": "Tailando batas",
-      "buy": "39,70",
-      "sell": "32,80"
+      "buy": "39,50",
+      "sell": "32,70"
     },
     {
       "code": "AED",
       "name": "JAE Dirhamas",
-      "buy": "4,18",
-      "sell": "3,79"
+      "buy": "4,16",
+      "sell": "3,77"
     },
     {
       "code": "BYN",
